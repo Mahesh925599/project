@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapido</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .header{
+            width: 100%;
+            height:900px;
+            border: 0px solid azure;
+            background-color: rgb(183, 241, 227);
+
+        }
+        .card{
+            width: 100%;
+            height:100px ;
+            border: 1px solid white;
+            background-color: azure;
+        }
+        button {
+            font-size: 20px;
+            border-radius:150px ;
+            background-color: yellow;
+        }
+        h1{
+            font-size:30px ;
+            position: relative;
+            top: 2px;
+        }
+        a{
+            font-size:30px ;
+            text-decoration: none;
+            cursor: pointer;
+            margin-left: 120px;
+            color: black;
+        }
+        a:hover{
+            color: #df5757;
+            text-decoration:underline;
+        }
+        h2{
+            font-size:80px ;
+            text-align: center;
+            color: rgb(18, 18, 19);
+            position: relative;
+            top:30px ;
+        }
+        form{
+            text-align: center;
+        }
+       input{
+            font-size:60px ;
+            border-radius:20px ;
+       }
+       .content{
+            width:100% ;
+            height:800px ;
+            border: 1px solid azure;
+            background-color: rgb(235, 240, 241);
+            display: flex;
+            
+           
+       }
+       
+       .icon1{
+           font-size:10px ;
+           position: relative;
+           top:20%;
+           right: 5%;
+        
+           
+       }
+       .icon2{
+           font-size:10px ;
+           position: relative;
+           top:20%;
+           left: 1%;
+          
+
+       }
+       .icon3{
+           font-size:10px ;
+           position: relative;
+           top:20%;
+           left: 6%;
+          
+
+       }
+       .icon4{
+           font-size:10px ;
+           position: relative;
+           top:20%;
+           left:10% ;
+          
+
+       }
+       .icon5{
+           font-size:10px ;
+           position: relative;
+           top:60%;
+           right: 60%;
+          
+
+       }
+       .icon6{
+           font-size:10px ;
+           position: relative;
+           top:60%;
+           right: 50%;
+           
+           
+       }
+       h6{
+         font-size: 40px;
+         text-align: center;
+         position: relative;
+         bottom: 18%;
+       } 
+       h3{
+         font-size: 50px;
+         color: black;
+         position: relative;
+         top: 30px;
+         left:4% ;
+       } 
+       h3::first-letter{
+         color: green;
+       }
+       h5{
+         font-size: 50px;
+         color: black;
+         position: relative;
+         left: 5%;
+
+       }
+       .redo{
+       
+        width: 100%;
+        height:600px;
+        border: 1px solid white;
+        background-color: rgb(243, 248, 248);
+       }
+       h4{
+        font-size: 70px;
+        position: relative;
+        left:10%;
+        top: 70px;
+       }
+       p{
+         font-size: 40px;
+         line-height:1.5em ;
+        position: relative;
+        left:10%;
+        top: 70px;
+       }
+       span button{
+          font-size: 50px;
+        background-color: rgb(22, 22, 24);
+        color: azure;
+        position: relative;
+        left:10%;
+        top: 100px;
+       }
+       h4::first-letter{
+           color: rgb(0, 38, 255);
+       }
+       h{
+        font-size: 50px;
+        text-align: center;
+        position: relative;
+        left:80px ;
+        bottom:1100px;
+       }
+       .letter{
+         font-size:70px ;
+         color: rgb(26, 32, 42);
+         line-height:1.5em ;
+         position: relative;
+         left:50% ;
+         bottom:1100px ;
+       }
+       p2{
+         font-size: 50px;
+         position: relative;
+         left:50% ;
+         bottom:1000px ;
+       }
+       .ride{
+          font-size: 80px;
+          position: relative;
+          left:10%;
+          bottom:500px;
+       }
+       p4{
+         font-size: 50px;
+         position: relative;
+         left:10% ;
+         bottom:450px ;
+       }
+       p5{
+         font-size: 50px;
+         color: blue;
+         position: relative;
+         left:10% ;
+         bottom:900px ;
+       }
+       .name{
+        font-size:60px ;
+        color: white;
+        text-align: center;
+       }
+      .text1{
+        font-size: 40px;
+        color: white;
+        position: relative;
+        top: 80px;
+        left:35%;
+       }
+       .text2{
+        font-size: 40px;
+        color: white;
+        position: relative;
+        bottom: 20px;
+        left:53%;
+       }
+       .star{
+         width: 100%;
+         height: 200px;
+         border: 0px solid white ;
+       }
+       .rapido{
+        width:100% ;
+        height: 500px;
+        border: 1px solid white;
+        background-color: rgb(234, 241, 241);
+      
+       }
+       .logo{
+        width:150px ;
+        height: 50px;
+        border: 1px solid yellow;
+        background-color: yellow;
+        border-radius:30px ;
+        position: relative;
+        left: 80px;
+        top: 50px;
+       }
+       h1{
+        text-align: center;
+        color: black;
+        position: relative;
+        bottom:15px ;
+       }
+       .font{
+            font-size: 10px;
+            line-height:1.5em;
+            cursor: pointer;
+            display:grid;
+            justify-content: start;
+            gap: 5px;
+            position: relative;
+            top: 60px;
+            left: 55px;
+
+       }
+       
+       
+       .tax{
+           font-size: 10px;
+            line-height:1.6em;
+            cursor: pointer;
+            display:grid;
+            justify-content: start;
+            gap: 5px;
+            position: relative;
+            bottom:80%;
+            left: 20%;
+       }
+      
+       .footer{
+        width: 100%;
+        height: 50px;
+        border: 1px solid white;
+        background-color: rgb(244, 249, 250);
+        position: relative;
+        bottom: 50%;
+       }
+       
+       
+
+       
+       
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="card">
+           <button><h1>Rapido</h1></button>
+            <a href="#">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Rapido Ads</a>
+            <a href="#">Safety</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact us</a>
+            <i class="fa-solid fa-list" style="font-size:30px ; position: relative;left:16%;cursor:pointer;"></i>
+            <i class="fa-solid fa-microphone"style="font-size:30px ; position: relative;left:20%;cursor:pointer ;"></i>
+        </div>
+        <h2>Bharat Moves On Rapido!</h2>
+        
+        <form>
+            <input type="text" placeholder="Enter Pickup Location"><i class="fa-solid fa-location-dot" style="font-size: 40px; position: relative; right: 5%;"></i>
+        <br><br><br><br>
+            <input type="text"  placeholder="Enter Drop Location" ><i class="fa-solid fa-location-crosshairs" style="font-size: 40px; position: relative; right: 5%;"></i> <br><br><br><br>
+          <input type="text" placeholder="Book Ride" style="font-size: 40px; background-color: yellow; text-align: center; border-radius:70px ;position: relative;right: 30px;"> 
+        </form>
+    </div>
+       <div class="content">
+            <h3>Our<hr></h3> <h5>Services</h5>
+           <div class="icon1">
+              <img src="c9bf4e04eeb9f9e5a52c55a143d095c5_1738146120477.webp"><br>
+               <h6>Bike</h6>
+          </div>
+          <div class="icon2">
+             <img src="baa331808b70d22c33bdcb6e96c3a104_1738146204279.webp"><br>
+             <h6>Auto</h6>
+          </div>
+          <div class="icon3">
+             <img src="1075eff8297f3213f71cf66b5852ced5_1738146244087.webp"><br>
+             <h6>Auto Share</h6>
+          </div>
+          <div class="icon4">
+             <img src="5e0eec287db4aae2e64b17b9fa04cbe0_1738146281373.webp"><br>
+             <h6>Parcel</h6>
+          </div>
+          <div class="icon5">
+             <img src="dd03f189ce375502079087fa3688f981_1738146314270.webp"><br>
+             <h6>Cab Economy</h6>
+          </div>
+          <div class="icon6">
+             <img src="ed7c8d4653fee97d2cd5c76f00871d72_1738146343883.webp"><br>
+             <h6>Car Premium</h6>
+          </div>
+           
+       </div>
+         <div class="redo">
+                 <h4><b><span>Get</span> Quick Rides,<br> Low Fares</b></h4>
+                 <p>In Rapido we ensure our<br>
+                 customers get rides quickly at<br>
+                  the most affordable prices.</p>
+                  <span><button>Book a Ride <i class="fa-solid fa-arrow-right"></i></button></span>
+                  <div class="image">
+                      <img src="7bfb291ed6fd8fef3949b695f66f0441_1738146457741.webp" style="height: auto; width: 800px; max-width:100% ; border-radius: 3px; position: relative;left:55% ; bottom:550px ;">
+                       <div class="image1">
+                        <img src="c1ec7791629614c8c040a2a8c68bbc79_1738146545252.webp"  style="height: auto; width: 900px; max-width:100% ; position: relative; bottom:300px ; left: 50px;">
+                          <div class="letter " ><b>Flexible Hours &<br> High Earnings</b></div>
+                          <p2>Join as a Rapido captain and <br>
+                              earn on your own terms.<br>
+                              Driver whenever you want.</p2>
+                              <a href="https://rapido.onelink.me/KKhL/4ce7fd6d" class="jsx-565104965 cta" style="background: rgb(26, 32, 42); color: rgb(246, 247, 249); font-size:60px ; border-radius:30px ; position: relative; left:18%; bottom:800px ;">Start Earning<i class="fa-solid fa-arrow-right"></i></a>
+                       </div>
+                  </div>
+                  <div class="ride"><b>Safety for all</b></div>
+                    <p4>At Rapido, your safety is our<br> 
+                        priority. We’re dedicated to <br>
+                        making every ride safe and<br>
+                        comfortable.</p4><br><br><br>
+                        <p5>Know More <i class="fa-solid fa-greater-than" style="font-size: 30px;"></i> </p5>
+                            <img src="fc70552b297693e48cef580e9f9c50c3_1738574004491.webp" style="width: 600px; height: 600px; position: relative;left:40%; bottom: 850px;">
+                            <div style="width: 100%; height:400px ; border: 1px solid black; background-color: black; position: relative; bottom:600px ;">
+                                <div class="name"><b>Download Now</b></div>
+                                 <img src="5c6ff9a6070679cf24dbf94c5b78fbbc_1743499170110.svg" style="width: 80px; height: 100px; position: relative; left: 40%; top: 30px;">
+                                  
+                                 <img src="d261bc5886ba0e8d96fe1257004bbfb7_1738146890759.webp" style="width: 80px; height: 80px;position: relative; left: 52%; top: 20px;">
+                                 <div class="text1">Rapido: Bike-Taxi,<br> Auto & Cabs</div>
+                                 <div class="text2">Rapido Captain:<br> Drive & Earn</div>
+                                 <br><br><br><br><br><hr>
+                                  <div class="star">
+                                      <img src="accad5713b1c3eea6c5fe812ae1b411c_1737391637497.svg" style="width: 80%; height: 80%; position: relative;left:10px ; top: 60px;">
+                                      <img src="0a78fb804f5a18beb78abbf9380ee332_1737391634474.svg" style="width: 80%; height: 80%; position: relative;left:12% ; bottom: 100px;">
+                                      <img src="d132b2d8ca47e2802f3fbcfc554d77db_1737391638642.svg" style="width: 80%; height: 80%; position: relative;left:23% ; bottom: 260px;">
+                                  </div><br><br><hr>
+
+                                   <div class="rapido">
+                                       <div class="logo">
+                                          <h1>Rapido</h1><br>
+                                        </div>
+                                        <div class="font">
+                                            <h1>Home</h1>
+                                            <h1>About us</h1>
+                                            <h1>Careers</h1>
+                                            <h1>Safety</h1>
+                                            <h1>Blog</h1>
+                                            <h1>Press</h1>
+                                            <h1>Privacy policy</h1>
+                                            
+                                        </div><br><br><br><hr>
+                                        <div class="tax">
+                                             <h1>Customer Terms - Bike Taxi </h1>
+                                             <h1>Customer Terms - Cabs and  Auto </h1>
+                                             <h1>Corporate Affairs </h1>
+                                             <h1>Captain Terms- Bike Taxi </h1>
+                                             <h1>Captain Terms - Cabs and Auto</h1>
+                                        </div>
+                                         <div class="footer">
+                                           <h1>© 2025 Rapido Transportation. All rights reserved.</h1>
+                                         </div>
+                                   </div>
+                                </div> 
+                                  
+                            </div>
+                        
+                 
+         </div>
+</body>
+</html>
